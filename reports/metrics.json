@@ -1,0 +1,19 @@
+{
+  "roc_auc": 0.9809,
+  "avg_precision": 0.878,
+  "threshold": 0.89,
+  "fraud_precision": 0.9,
+  "fraud_recall": 0.8265,
+  "fraud_f1": 0.8617,
+  "accuracy": 0.9995,
+  "confusion_matrix": [
+    [
+      56855,
+      9
+    ],
+    [
+      17,
+      81
+    ]
+  ]
+}

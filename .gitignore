@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Data (too large for git)
+data/creditcard.csv
+data/*.csv
+
+# Models (large binaries)
+models/*.pkl
+
+# Reports (generated)
+reports/*.png
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Kaggle
+kaggle.json
+~/.kaggle/
+
+# Docker
+.dockerignore
